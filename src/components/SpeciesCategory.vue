@@ -50,17 +50,17 @@
       <b-card fluid class="h-100 bg-light" v-if="!category.name">
         <h3>CERO data vs eBird data</h3>
         La lista oficial de CERO se encuentra aquí : <a href="https://ceroecuador.wordpress.com/lista-oficial/">https://ceroecuador.wordpress.com/lista-oficial/</a>. <br />
-        Este es el listado oficial de aves del Ecuador y comprende 1735 especies (1685 confirmadas, 50 no documentadas) hasta junio de 2025.<br />
+        Este es el listado oficial de aves del Ecuador y comprende 1746 especies (1699 confirmadas, 47 no documentadas) hasta noviembre de 2026.<br />
         <br />
-        El listado de eBird es <a href="https://ebird.org/region/EC/bird-list">https://ebird.org/region/EC/bird-list</a> (1713 especies para el 4 de noviembre 2026)<br />
+        El listado de eBird es <a href="https://ebird.org/region/EC/bird-list">https://ebird.org/region/EC/bird-list</a> (1713 especies para el 9 de diciembre 2026 : 1710 + 3 "provisional")<br />
         Por favor, seleccione una categoría.<br />
         <b>HISTORICO</b>
         <ul>
-          <li>4 de noviembre 2026 : 1713 especies : Roseate Tern, Saltmarsh Willet, Brown Skua, Yellow-throated Warbler, Mississippi Kite</li>
-          <li>27 de octubre 2026 : Cambios taxonomicos en eBird => +1 especie (Beardless-Tyrannulet)</li>
-          <li>3 de agosto 2026 : 1706 especies : White-tailed Tropicbird y Hooded Warbler</li>
-          <li>18 de junio 2026 : 1704 especies : Brown Booby y Red-billed Ground-Cuckoo</li>
-          <li>15 de abril 2026 : Primera version de la app con 1702 especies en eBird Ecuador</li>
+          <li>9 de diciembre 2026: Usando la lista oficial de CERO de 2026</li>
+          <li>8 de noviembre 2026 : 1713 especies : Eastern Olivaceous Flatbill, Roseate Tern, Brown Skua, Yellow-throated Warbler y Mississippi Kite</li>
+          <li>27 de octubre 2026 : Cambios taxonomicos en eBird => +2 especies (Beardless-Tyrannulet, Willet)</li>
+          <li>3 de agosto 2026 : 1706 especies : White-tailed Tropicbird, Hooded Warbler, Brown Booby y Red-billed Ground-Cuckoo</li>
+          <li>15 de abril 2026 : Primera version de la app con 1702 especies en eBird Ecuador y 1735 en CERO (1685 confirmadas, 50 no documentadas)</li>
         </ul>
         <b-button squared v-b-toggle.sidebar-categories class="categories-button" v-show="show_categories_button">Ver categorías</b-button>
       </b-card>

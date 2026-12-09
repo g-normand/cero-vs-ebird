@@ -1,6 +1,6 @@
 # cero-vs-ebird
 
-CERO records (https://ceroecuador.wordpress.com/lista-oficial/) vs eBird records (https://ebird.org/region/EC/bird-list)
+Comparison between CERO records (https://ceroecuador.wordpress.com/lista-oficial/) and eBird records (https://ebird.org/region/EC/bird-list)
 
 Inspired by <a href="https://github.com/Zoziologie">Zoziologie</a> web apps :)
 
@@ -13,6 +13,8 @@ make pip
 make diff_cero_and_ebird
 npm install
 npm run dev
+
+sed -i 's/[api_key]//g' data/Bird_List_EC.html
 ```
 
 EBIRD VS CERO:

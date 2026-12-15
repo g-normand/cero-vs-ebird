@@ -25,10 +25,10 @@ pip: virtualenv
 
 clean:
 	find . -name '*.pyc' -delete
+
 diff_cero_and_ebird:
-	$(VENV) && python3 diff_cero_and_ebird.py
-	
-	
+	$(VENV) && python3 diff_cero_and_ebird.py &> new_list.csv
+	meld new_list.csv data/species_list.csv
 
 deploy:
 	npm run build

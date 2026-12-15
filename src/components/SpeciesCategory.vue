@@ -10,6 +10,7 @@
             responsive
             :fields="[
               { key: 'english_name', label: 'Especie', sortable: true },
+              { key: 'scientific_name', label: 'Nombre cientifico', sortable: true },
               { key: 'notes', label: 'Nota', sortable: true },
               { key: 'ebird_checklist', label: 'Checklist', sortable: true },
             ]"

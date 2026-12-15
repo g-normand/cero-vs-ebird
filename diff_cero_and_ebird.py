@@ -7,6 +7,14 @@ CERO = {'x': 'confirmed', 'nb': 'non breeding', 'in': 'introduced', 'ex':'extinc
 'x/nb': 'confirmed + non breeding', 'v': 'vagrant', 'un': 'unconfirmed', 'un(i)' : 'introduced not breeding'}
 simple = False
 
+scientific_names = {}
+scientific_names['Brown Skua'] = 'Stercorarius antarcticus'
+scientific_names['Scarlet-fronted Parakeet'] = 'Psittacara wagleri'
+scientific_names['Hooded Warbler'] = 'Setophaga citrina'
+scientific_names['White-booted Racket-tail'] = 'Ocreatus underwoodii'
+scientific_names['Peruvian Racket-tail'] = 'Ocreatus peruanus'
+scientific_names['Mallard'] = ''
+scientific_names['Red Junglefowl'] = ''
 
 ebird_link = {}
 ebird_link['Puna Snipe'] = 'https://ebird.org/species/punsni1'
@@ -27,9 +35,44 @@ ebird_link['Southern Yellowthroat'] = 'https://ebird.org/species/masyel5'
 ebird_link['Cinereous Finch'] = 'https://ebird.org/species/ciwfin1'
 ebird_link['Stripe-backed Bittern'] = 'https://ebird.org/species/stbbit1'
 ebird_link['Brown-crested Flycatcher'] = 'https://ebird.org/species/bncfly'
+ebird_link['Booted Racket-tail'] = ''
+ebird_link['Wattled Curassow'] = 'https://ebird.org/species/watcur1'
+ebird_link['Pavonine Cuckoo'] = 'https://ebird.org/species/pavcuc1'
+ebird_link['Piping Plover'] = 'https://ebird.org/species/pipplo'
+ebird_link['Black-browed Albatross'] = 'https://ebird.org/species/bkbalb'
+ebird_link['Ashy Storm Petrel'] = 'https://ebird.org/species/asspet'
+ebird_link['Southern Giant Petrel'] = 'https://ebird.org/species/angpet1'
+ebird_link['Northern Giant Petrel'] = 'https://ebird.org/species/norgip1'
+ebird_link['Juan Fernandez Petrel'] = 'https://ebird.org/species/jufpet'
+ebird_link['Stripe-backed Bittern'] = 'https://ebird.org/species/stbbit1'
+ebird_link['Spot-tailed Nightjar'] = 'https://ebird.org/species/sptnig1'
+ebird_link['Nacunda Nighthawk'] = 'https://ebird.org/species/nacnig1'
+ebird_link['Green-tailed Goldenthroat'] = 'https://ebird.org/species/grtgol1'
+ebird_link['Turquoise-throated Puffleg'] = 'https://ebird.org/species/tutpuf1'
+ebird_link['Rufous-crested Coquette'] = 'https://ebird.org/species/ruccoq1'
+ebird_link['Sapphire-spangled Emerald'] = 'https://ebird.org/species/saseme1'
+ebird_link['White-chinned Sapphire'] = 'https://ebird.org/species/whcsap1'
+ebird_link['Splendid Woodpecker'] = 'https://ebird.org/species/crbwoo4'
+ebird_link['Tui Parakeet'] = 'https://ebird.org/species/tuipar1'
+ebird_link['Rusty-faced Parrot'] = 'https://ebird.org/species/rufpar2'
+ebird_link['Pompadour Cotinga'] = 'https://ebird.org/species/pomcot1'
+ebird_link['Brown-crested Flycatcher'] = 'https://ebird.org/species/bncfly'
+ebird_link["Jelski's Black Tyrant"] = 'https://ebird.org/species/andtyr3'
+ebird_link['Bar-bellied Woodcreeper'] = 'https://ebird.org/species/babwoo1'
+ebird_link['Curve-billed Scythebill'] = 'https://ebird.org/species/cubscy1'
+ebird_link['Bay Hornero'] = 'https://ebird.org/species/pabhor2'
+ebird_link['Pale-legged Hornero'] = 'https://ebird.org/species/palhor3'
+ebird_link['Western Warbling Vireo?'] = 'https://ebird.org/species/eawvir1'
+ebird_link['Tree Swallow'] = 'https://ebird.org/species/treswa'
+ebird_link['Grasshopper Sparrow'] = 'https://ebird.org/species/graspa'
+ebird_link['Ovenbird'] = 'https://ebird.org/species/ovenbi1'
+ebird_link['Southern Yellowthroat'] = 'https://ebird.org/species/masyel5'
+ebird_link['Cinereous Finch'] = 'https://ebird.org/species/ciwfin1'
+ebird_link['Western Hemispingus'] = 'https://ebird.org/species/bkehem3'
+ebird_link['Piura Hemispingus'] = 'https://ebird.org/species/bkehem1'
 
 
-def verify_cero_comments(english_name, value):
+def verify_cero_comments(english_name):
 
     if english_name in  ['Maranon Pigeon', 'Sharp-tailed Sandpiper', 'Red-tailed Tropicbird']:
         return 'no confiable sin documentación'
@@ -58,9 +101,7 @@ def verify_cero_comments(english_name, value):
         return 'la única foto es demasiado pobre para confirmar; el registro de todos modos está en evaluación para el próximo reporte: https://ebird.org/checklist/S145221574'
     if english_name == 'Blue-billed White Tern':
         return 'hay otros registros de las mismas fechas que tienen fotos; he contactado a los observadores para que envíen sus registros a CERO para incluir en el reporte 8'
-    
-
-    return value
+    return ''
 
 
 def extract_cero_data():
@@ -73,18 +114,28 @@ def extract_cero_data():
     for row in ws.iter_rows(min_row=2):
         nb_row += 1
         english_name = row[2].value   # Column C (English Name AviList)
+        scientific_name = row[3].value # Column D
         value = row[4].value # Column E
     
         if english_name is not None:
             if simple:
-                cero_data[english_name] = (CERO[value], nb_row)
+                cero_data[english_name] = dict(value=CERO[value], nb_row=nb_row)
             else:
-                cero_data[english_name] = (f"cero,,{english_name},,{CERO[value]}", nb_row)
+                cero_data[english_name] = dict(
+                  english_name=english_name,
+                  scientific_name=scientific_name,
+                  url='',
+                  value=CERO[value],checklist='',
+                  nb_row=nb_row)
     
             if value == 'un':
-                cero_unconfirmed[english_name] = (CERO[value], nb_row)
+                value = verify_cero_comments(english_name)
+                cero_unconfirmed[english_name] = dict(value=value, 
+                  scientific_name=scientific_name, nb_row=nb_row, english_name=english_name)
             if value == 'in':
-               cero_introduced[english_name] = (CERO[value], nb_row)
+                value = verify_cero_comments(english_name)
+                cero_introduced[english_name] = dict(value=value, 
+                  scientific_name=scientific_name, nb_row=nb_row, english_name=english_name)
     return cero_data, cero_unconfirmed, cero_introduced
 
 def replace_with_cero_names(html):
@@ -188,6 +239,23 @@ def replace_with_cero_names(html):
     html = html.replace('Espanola Ground Finch', 'Espanola Cactus Finch')
     html = html.replace('White-necked Parakeet', 'White-breasted Parakeet')
     return html
+    
+    
+
+def verify_ebird_comments(english_name, value):
+
+    if english_name in  ['Brown Skua']:
+        return 'Nuevo para Ecuador'
+    if english_name in ['White-booted Racket-tail', 'Peruvian Racket-tail']:
+        return '1 especie en CERO (Booted Racket-tail)'
+    if english_name in ['Hooded Warbler']:
+        return 'Rechazado por el CERO'
+    if english_name == 'Scarlet-fronted Parakeet':
+        return 'Escapado?'
+    if english_name == 'White-winged Parakeet':
+        return 'hay datos no naturalizados (a averiguar)'
+    return value
+
 
 def extract_ebird_observations():
     ebird_data = {}
@@ -197,8 +265,10 @@ def extract_ebird_observations():
 
     html = replace_with_cero_names(html)
     soup = BeautifulSoup(html, 'html.parser')
+    nb_row = 0
 
     for li in soup.find_all('li', class_='BirdList-list-list-item'):
+        nb_row += 1
         time_tag = li.find('time')
         is_sensitive = li.find('button', class_='Sensitive-badge') is not None
         if (time_tag and time_tag.has_attr('datetime')) or is_sensitive:
@@ -211,11 +281,11 @@ def extract_ebird_observations():
             if is_exotic:
                 continue
             is_provisional = li.find('svg', class_='Icon--exoticProvisional') is not None
+            is_naturalized = li.find('svg', class_='Icon--exoticNaturalized') is not None
+           
             if is_provisional:
                 value = f'dato ebird (PROVISIONAL)'
-
-            is_naturalized = li.find('svg', class_='Icon--exoticNaturalized') is not None
-            if is_naturalized:
+            elif is_naturalized:
                 value = f'dato ebird (NATURALIZED)'
             elif time_tag:
                 checklist = li.find('div', class_='Obs-date').find('a').get('href')
@@ -224,12 +294,15 @@ def extract_ebird_observations():
             else:
                 value = 'dato en ebird'
 
-            value = verify_cero_comments(english_name, value)
-
+            value = verify_ebird_comments(english_name, value)
             if simple:
-                ebird_data[english_name] = value
+                ebird_data[english_name] = dict(value=value, nb_row=nb_row)
             else:
-                ebird_data[english_name] = f'ebird,,{english_name},https://ebird.org/species/{ebird_id},{value},{checklist}'
+                ebird_data[english_name] = dict(english_name=english_name,
+                				url=f'https://ebird.org/species/{ebird_id}',
+                				value=value,
+                				checklist=checklist,
+                				nb_row=nb_row)
 
     if len(ebird_data) == 0:
         raise ValueError("ebird_data can't be null")
@@ -241,35 +314,56 @@ cero_data, cero_unconfirmed, cero_introduced = extract_cero_data()
 only_in_ebird = {k: ebird_data[k] for k in ebird_data.keys() - cero_data.keys()}
 only_in_cero = {k: cero_data[k] for k in cero_data.keys() - ebird_data.keys()}
 
+
+def print_data(source, data):
+    print(f"{source},{data['scientific_name']},{data['english_name']},{data['url']},{data['value']},{data['checklist']}")
+
+
+
 print(f'ONLY IN EBIRD ({len(only_in_ebird)})')
-for english_name in only_in_ebird:
+for english_name, value in sorted(only_in_ebird.items(), key=lambda item: item[1]['nb_row']):
     if simple:
         print(english_name, ' : ', ebird_data[english_name])
     else:
-        print(ebird_data[english_name])
+        ebird_data[english_name]['scientific_name'] = scientific_names[english_name]
+        print_data('ebird', ebird_data[english_name])
+
 print('')
 print(f'ONLY IN CERO ({len(only_in_cero)})')
-
-for english_name, (value, nb_row) in sorted(only_in_cero.items(),
-                                            key=lambda item: item[1][1]):
+for english_name, value in sorted(only_in_cero.items(), key=lambda item: item[1]['nb_row']):
     if simple:
         print(english_name, ':', value)
     else:
-        print(value)
+        cero_data[english_name]['url'] = ebird_link[english_name]
+        print_data('cero', cero_data[english_name])
 
 print('')
 print(f'___ INTRODUCED IN THE CERO LIST__({len(cero_introduced)})')
-for english_name, (value, nb_row) in sorted(cero_introduced.items(),
-                                            key=lambda item: item[1][1]):
+for english_name, species in sorted(cero_introduced.items(),
+                                            key=lambda item: item[1]['nb_row']):
     if simple:
         print(english_name, ' : ', ebird_data[english_name])
     else:
-        print(ebird_data[english_name].replace('ebird,', 'introduced,'))
+        if english_name in ebird_data:
+           species['url'] = ebird_data[english_name]['url']
+           species['checklist'] = ebird_data[english_name]['checklist']
+           species['value'] = ebird_data[english_name]['value']
+        else:
+           species['url'] = ebird_link[english_name]
+           species['checklist'] = ''
+        print_data('introduced', species)
+
 print('')
 print(f'___UNCONFIRMED IN THE CERO LIST__ ({len(cero_unconfirmed)})')
-for english_name, (value, nb_row) in sorted(cero_unconfirmed.items(),
-                                            key=lambda item: item[1][1]):
+for english_name, species in sorted(cero_unconfirmed.items(),
+                                   key=lambda item: item[1]['nb_row']):
     if simple:
         print(english_name, ' ; ', ebird_data[english_name] if english_name in ebird_data else 'NO DATA',' ; ', ebird_checklists[english_name] if english_name in ebird_checklists else 'NO DATA')
     else:
-        print(ebird_data[english_name].replace('ebird,', 'unconfirmed,') if english_name in ebird_data else f'unconfirmed,,{english_name},{ebird_link[english_name]},,')
+        if english_name in ebird_data:
+           species['url'] = ebird_data[english_name]['url']
+           species['checklist'] = ebird_data[english_name]['checklist']
+        else:
+           species['url'] = ebird_link[english_name]
+           species['checklist'] = ''
+        print_data('unconfirmed', species)

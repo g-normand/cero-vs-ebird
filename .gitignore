@@ -3,4 +3,5 @@
 data/MyEBirdData.csv
 node_modules/
 dist/
-data/Bird_List_EC_files/
+data/Bird_List_EC*
+new_list.csv

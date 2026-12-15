@@ -1,100 +1,99 @@
 category,scientific_name,english_name,species_code,notes, ebird_checklist
-ebird,,Scarlet-fronted Parakeet,https://ebird.org/species/scfpar2,Escapado?,https://ebird.org/checklist/S283161201
-ebird,,Hooded Warbler,https://ebird.org/species/hoowar,Rechazado por el CERO,https://ebird.org/checklist/S25615863
-ebird,,Brown Skua,https://ebird.org/species/brnsku3,Nuevo para Ecuador,https://ebird.org/checklist/S402112251
-ebird,,White-booted Racket-tail,https://ebird.org/species/boorat1,1 species en CERO (Booted Racket-tail),https://ebird.org/checklist/S416101034
-ebird,,Peruvian Racket-tail,https://ebird.org/species/boorat2,1 species en CERO (Booted Racket-tail),https://ebird.org/checklist/S416079381
-
-cero,,Wattled Curassow,https://ebird.org/species/watcur1,confirmed
-cero,,Pavonine Cuckoo,https://ebird.org/species/pavcuc1,confirmed
-cero,,Piping Plover,https://ebird.org/species/pipplo,vagrant
-cero,,Puna Snipe,https://ebird.org/species/punsni1,unconfirmed
-cero,,Blue Noddy,https://ebird.org/species/bugnod,unconfirmed (nuevo 2026?)
-cero,,Black-browed Albatross,https://ebird.org/species/bkbalb,vagrant
-cero,,Ashy Storm Petrel,https://ebird.org/species/asspet,unconfirmed
-cero,,Southern Giant Petrel,https://ebird.org/species/angpet1,vagrant
-cero,,Northern Giant Petrel,https://ebird.org/species/norgip1,vagrant
-cero,,Southern Fulmar,https://ebird.org/species/souful1,unconfirmed
-cero,,Juan Fernandez Petrel, https://ebird.org/species/jufpet,vagrant
-cero,,Mottled Petrel,https://ebird.org/species/motpet,unconfirmed
-cero,,Stripe-backed Bittern,https://ebird.org/species/stbbit1,unconfirmed
-cero,,Spot-tailed Nightjar,https://ebird.org/species/sptnig1,confirmed
-cero,,Nacunda Nighthawk,https://ebird.org/species/nacnig1,vagrant
-cero,,Green-tailed Goldenthroat,https://ebird.org/species/grtgol1,unconfirmed
-cero,,Turquoise-throated Puffleg,https://ebird.org/species/tutpuf1,confirmed
-cero,,Rufous-crested Coquette,https://ebird.org/species/ruccoq1,unconfirmed
-cero,,Blue-tufted Starthroat, https://ebird.org/species/bltsta2,unconfirmed
-cero,,Sapphire-spangled Emerald,https://ebird.org/species/saseme1,unconfirmed
-cero,,White-chinned Sapphire,https://ebird.org/species/whcsap1,confirmed
-cero,,Rufous-thighed Kite,https://ebird.org/species/rutkit1,unconfirmed
-cero,,Splendid Woodpecker,https://ebird.org/species/crbwoo4,confirmed (subspecies in ebird)
-cero,,Tui Parakeet,https://ebird.org/species/tuipar1,unconfirmed
-cero,,Rusty-faced Parrot,https://ebird.org/species/rufpar2,unconfirmed
-cero,,Pompadour Cotinga,https://ebird.org/species/pomcot1,confirmed
-cero,,Brown-crested Flycatcher,https://ebird.org/species/bncfly,unconfirmed
-cero,,Jelski's Black Tyrant,https://ebird.org/species/andtyr3,confirmed
-cero,,Bar-bellied Woodcreeper,https://ebird.org/species/babwoo1,confirmed
-cero,,Curve-billed Scythebill,https://ebird.org/species/cubscy1,confirmed
-cero,,Bay Hornero,https://ebird.org/species/pabhor2,unconfirmed
-cero,,Pale-legged Hornero,https://ebird.org/species/palhor3,confirmed
-cero,,Western Warbling Vireo?,https://ebird.org/species/eawvir1,vagrant
-cero,,Tree Swallow,https://ebird.org/species/treswa,unconfirmed
-cero,,Grasshopper Sparrow,https://ebird.org/species/graspa,extinct
-cero,,Ovenbird,https://ebird.org/species/ovenbi1,non breeding
-cero,,Southern Yellowthroat,https://ebird.org/species/masyel5,unconfirmed
-cero,,Cinereous Finch,https://ebird.org/species/ciwfin1,unconfirmed
-cero,,Western Hemispingus,https://ebird.org/species/bkehem3,confirmed (subspecies in ebird)
-cero,,Piura Hemispingus,https://ebird.org/species/bkehem1,confirmed (subspecies in ebird)
-introduced,,Rock Pigeon,https://ebird.org/species/rocpig,NATURALIZED,
-introduced,,White-winged Parakeet,https://ebird.org/species/whwpar,hay datos no naturalizados (a averiguar),https://ebird.org/checklist/S320960748
-introduced,,Tricolored Munia,https://ebird.org/species/trimun,NATURALIZED,
-introduced,,House Sparrow,https://ebird.org/species/houspa,NATURALIZED,
-introduced,,Red-crested Cardinal, https://ebird.org/species/reccar,PROVISIONAL,
-
-unconfirmed,,Red-billed Ground Cuckoo,https://ebird.org/species/rbgcuc1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S226661993
-unconfirmed,,Maranon Pigeon,https://ebird.org/species/perpig2,no confiable sin documentación,https://ebird.org/checklist/S197029103
-unconfirmed,,Puna Snipe,https://ebird.org/species/punsni1,,
-unconfirmed,,Black Turnstone,https://ebird.org/species/blktur,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S19631245
-unconfirmed,,Sharp-tailed Sandpiper,https://ebird.org/species/shtsan,no confiable sin documentación,https://ebird.org/checklist/S258216205
-unconfirmed,,South Polar Skua,https://ebird.org/species/sopsku1,la única foto es demasiado pobre para confirmar; el registro de todos modos está en evaluación para el próximo reporte: https://ebird.org/checklist/S145221574,https://ebird.org/checklist/S196953829
-unconfirmed,,Chilean Skua,https://ebird.org/species/chisku1,este registro está publicado en el reporte 3. No cambia el estatus 'un' porque no tiene documentación,https://ebird.org/checklist/S19364840
-unconfirmed,,Blue-billed White Tern,https://ebird.org/species/whiter4,hay otros registros de las mismas fechas que tienen fotos; he contactado a los observadores para que envíen sus registros a CERO para incluir en el reporte 8,https://ebird.org/checklist/S285342278
-unconfirmed,,Blue Noddy,https://ebird.org/species/bugnod,,
-unconfirmed,,Roseate Tern,https://ebird.org/species/roster,Nuevo en 2026,https://ebird.org/checklist/S406677214
-unconfirmed,,Red-tailed Tropicbird,https://ebird.org/species/rettro,no confiable sin documentación,https://ebird.org/checklist/S43031631
-unconfirmed,,White-tailed Tropicbird,https://ebird.org/species/whttro,Nuevo en 2026,https://ebird.org/checklist/S415037212
-unconfirmed,,Black-footed Albatross,https://ebird.org/species/bkfalb,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S18959529
-unconfirmed,,Ashy Storm Petrel,https://ebird.org/species/asspet,,
-unconfirmed,,Southern Fulmar,https://ebird.org/species/souful1,,
-unconfirmed,,Flesh-footed Shearwater,https://ebird.org/species/flfshe,registro no aceptado por CERO por falta de información para excluir otras posibles especies,https://ebird.org/checklist/S19356590
-unconfirmed,,Gould's Petrel,https://ebird.org/species/goupet1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S27187381
-unconfirmed,,Mottled Petrel,https://ebird.org/species/motpet,,
-unconfirmed,,Kermadec Petrel,https://ebird.org/species/kerpet,excelente registro. No tengo idea cómo contactar al observador para incluirlo en el reporte 8,https://ebird.org/checklist/S139904862
-unconfirmed,,Cape Gannet,https://ebird.org/species/capgan1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S275902778
-unconfirmed,,Stripe-backed Bittern,https://ebird.org/species/stbbit1,,
-unconfirmed,,American Black Swift,https://ebird.org/species/blkswi,Nuevo en 2026,https://ebird.org/checklist/S129738947
-unconfirmed,,Green-tailed Goldenthroat,https://ebird.org/species/grtgol1,,
-unconfirmed,,Rufous-crested Coquette,https://ebird.org/species/ruccoq1,,
-unconfirmed,,Blue-tufted Starthroat,https://ebird.org/species/bltsta2,,
-unconfirmed,,Sapphire-spangled Emerald,https://ebird.org/species/saseme1,,
-unconfirmed,,Rufous-thighed Kite,https://ebird.org/species/rutkit1,,
-unconfirmed,,Mississippi Kite,https://ebird.org/species/miskit,Primer registro en 2026!,https://ebird.org/checklist/S404361021
-unconfirmed,,Tui Parakeet,https://ebird.org/species/tuipar1,,
-unconfirmed,,Rusty-faced Parrot,https://ebird.org/species/rufpar2,,
-unconfirmed,,Eastern Olivaceous Flatbill,https://ebird.org/species/olifla3,Nuevo en 2026,https://ebird.org/checklist/S410231372
-unconfirmed,,Brownish Elaenia,https://ebird.org/species/broela1,este registro irá en el reporte 8,https://ebird.org/checklist/S260870672
-unconfirmed,,Brown-crested Flycatcher,https://ebird.org/species/bncfly,,
-unconfirmed,,Piura Chat-Tyrant,https://ebird.org/species/pictyr1,este registro irá en el reporte 8,https://ebird.org/checklist/S197814796
-unconfirmed,,White-headed Marsh Tyrant,https://ebird.org/species/whmtyr1,ya le escribí al observador para que envíe su registro para el reporte 8,https://ebird.org/checklist/S262340675
-unconfirmed,,Bay Hornero,https://ebird.org/species/pabhor2,,
-unconfirmed,,White-eyed Vireo,https://ebird.org/species/whevir,Nuevo en 2026,https://ebird.org/checklist/S290184751
-unconfirmed,,Tree Swallow,https://ebird.org/species/treswa,,
-unconfirmed,,Black-collared Swallow,https://ebird.org/species/blcswa2,Nuevo en 2026,https://ebird.org/checklist/S414222940
-unconfirmed,,Cedar Waxwing,https://ebird.org/species/cedwax,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S19631174
-unconfirmed,,Eastern Meadowlark,https://ebird.org/species/easmea,ya le escribí a Miguel Hipo para que envíe su registro para el reporte 8,https://ebird.org/checklist/S210992209
-unconfirmed,,Southern Yellowthroat,https://ebird.org/species/masyel5,discutido como Geothlypis sp. en el reporte 7; en proceso de evaluación,
-unconfirmed,,Yellow-rumped Warbler,https://ebird.org/species/yerwar,Nuevo en 2026,https://ebird.org/checklist/S293577446
-unconfirmed,,Yellow-throated Warbler,https://ebird.org/species/yetwar,Nuevo en 2026,https://ebird.org/checklist/S414048245
-unconfirmed,,Pearly-breasted Conebill,https://ebird.org/species/pebcon1,Nuevo en 2026,https://ebird.org/checklist/S322724659
-unconfirmed,,Grey Seedeater,https://ebird.org/species/grysee1,hay otro registro de Dusan que está en revisión para el reporte 8; contactaré al observador para que permita incluir también este,https://ebird.org/checklist/S378189918
-unconfirmed,,Cinereous Finch,https://ebird.org/species/ciwfin1,,
+ebird,Stercorarius antarcticus,Brown Skua,https://ebird.org/species/brnsku3,Nuevo para Ecuador,https://ebird.org/checklist/S399612176
+ebird,Psittacara wagleri,Scarlet-fronted Parakeet,https://ebird.org/species/scfpar2,Escapado?,https://ebird.org/checklist/S283161201
+ebird,Setophaga citrina,Hooded Warbler,https://ebird.org/species/hoowar,Rechazado por el CERO,https://ebird.org/checklist/S25615863
+ebird,Ocreatus underwoodii,White-booted Racket-tail,https://ebird.org/species/boorat1,1 especie en CERO (Booted Racket-tail),https://ebird.org/checklist/S195837987
+ebird,Ocreatus peruanus,Peruvian Racket-tail,https://ebird.org/species/boorat2,1 especie en CERO (Booted Racket-tail),https://ebird.org/checklist/S196400455
+cero,Crax globulosa,Wattled Curassow,https://ebird.org/species/watcur1,confirmed,
+cero,Dromococcyx pavoninus,Pavonine Cuckoo,https://ebird.org/species/pavcuc1,confirmed,
+cero,Charadrius melodus,Piping Plover,https://ebird.org/species/pipplo,vagrant,
+cero,Gallinago andina,Puna Snipe,https://ebird.org/species/punsni1,unconfirmed,
+cero,Anous ceruleus,Blue Noddy,https://ebird.org/species/bugnod,unconfirmed (nuevo 2026),
+cero,Thalassarche melanophris,Black-browed Albatross,https://ebird.org/species/bkbalb,vagrant,
+cero,Hydrobates homochroa,Ashy Storm Petrel,https://ebird.org/species/asspet,unconfirmed,
+cero,Macronectes giganteus,Southern Giant Petrel,https://ebird.org/species/angpet1,vagrant,
+cero,Macronectes halli,Northern Giant Petrel,https://ebird.org/species/norgip1,vagrant,
+cero,Fulmarus glacialoides,Southern Fulmar,https://ebird.org/species/souful1,unconfirmed,
+cero,Pterodroma externa,Juan Fernandez Petrel,https://ebird.org/species/jufpet,vagrant,
+cero,Pterodroma inexpectata,Mottled Petrel,https://ebird.org/species/motpet,unconfirmed,
+cero,Botaurus involucris,Stripe-backed Bittern,https://ebird.org/species/stbbit1,unconfirmed,
+cero,Antiurus maculicaudus,Spot-tailed Nightjar,https://ebird.org/species/sptnig1,confirmed,
+cero,Chordeiles nacunda,Nacunda Nighthawk,https://ebird.org/species/nacnig1,vagrant,
+cero,Polytmus theresiae,Green-tailed Goldenthroat,https://ebird.org/species/grtgol1,unconfirmed,
+cero,Eriocnemis godini,Turquoise-throated Puffleg,https://ebird.org/species/tutpuf1,confirmed,
+cero,Ocreatus underwoodii,Booted Racket-tail,,confirmed,
+cero,Lophornis delattrei,Rufous-crested Coquette,https://ebird.org/species/ruccoq1,unconfirmed,
+cero,Heliomaster furcifer,Blue-tufted Starthroat,https://ebird.org/species/bltsta2,unconfirmed,
+cero,Chionomesa lactea,Sapphire-spangled Emerald,https://ebird.org/species/saseme1,unconfirmed,
+cero,Chlorestes cyanus,White-chinned Sapphire,https://ebird.org/species/whcsap1,confirmed,
+cero,Harpagus diodon,Rufous-thighed Kite,https://ebird.org/species/rutkit1,unconfirmed,
+cero,Campephilus splendens,Splendid Woodpecker,https://ebird.org/species/crbwoo4,confirmed (subspecies in ebird),
+cero,Brotogeris sanctithomae,Tui Parakeet,https://ebird.org/species/tuipar1,unconfirmed,
+cero,Hapalopsittaca amazonina,Rusty-faced Parrot,https://ebird.org/species/rufpar2,unconfirmed,
+cero,Xipholena punicea,Pompadour Cotinga,https://ebird.org/species/pomcot1,confirmed,
+cero,Myiarchus tyrannulus,Brown-crested Flycatcher,https://ebird.org/species/bncfly,unconfirmed,
+cero,Knipolegus signatus,Jelski's Black Tyrant,https://ebird.org/species/andtyr3,confirmed,
+cero,Hylexetastes stresemanni,Bar-bellied Woodcreeper,https://ebird.org/species/babwoo1,confirmed,
+cero,Campylorhamphus procurvoides,Curve-billed Scythebill,https://ebird.org/species/cubscy1,confirmed,
+cero,Furnarius torridus,Bay Hornero,https://ebird.org/species/pabhor2,unconfirmed,
+cero,Furnarius leucopus,Pale-legged Hornero,https://ebird.org/species/palhor3,confirmed,
+cero,Vireo swainsoni?,Western Warbling Vireo?,https://ebird.org/species/eawvir1,vagrant,
+cero,Tachycineta bicolor,Tree Swallow,https://ebird.org/species/treswa,unconfirmed,
+cero,Ammodramus savannarum,Grasshopper Sparrow,https://ebird.org/species/graspa,extinct,
+cero,Seiurus aurocapilla,Ovenbird,https://ebird.org/species/ovenbi1,non breeding,
+cero,Geothlypis velata,Southern Yellowthroat,https://ebird.org/species/masyel5,unconfirmed,
+cero,Piezorina cinerea,Cinereous Finch,https://ebird.org/species/ciwfin1,unconfirmed,
+cero,Sphenopsis ochracea,Western Hemispingus,https://ebird.org/species/bkehem3,confirmed (subspecies in ebird),
+cero,Sphenopsis piurae,Piura Hemispingus,https://ebird.org/species/bkehem1,confirmed (subspecies in ebird),
+introduced,Columba livia,Rock Dove,https://ebird.org/species/rocpig,dato ebird (NATURALIZED),
+introduced,Brotogeris versicolurus,White-winged Parakeet,https://ebird.org/species/whwpar,hay datos no naturalizados (a averiguar),https://ebird.org/checklist/S8027562
+introduced,Lonchura malacca,Tricolored Munia,https://ebird.org/species/trimun,dato ebird (NATURALIZED),
+introduced,Passer domesticus,House Sparrow,https://ebird.org/species/houspa,dato ebird (NATURALIZED),
+introduced,Paroaria coronata,Red-crested Cardinal,https://ebird.org/species/reccar,dato ebird (PROVISIONAL),
+unconfirmed,Neomorphus pucheranii,Red-billed Ground Cuckoo,https://ebird.org/species/rbgcuc1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S226661993
+unconfirmed,Patagioenas oenops,Maranon Pigeon,https://ebird.org/species/perpig2,no confiable sin documentación,https://ebird.org/checklist/S179368253
+unconfirmed,Gallinago andina,Puna Snipe,https://ebird.org/species/punsni1,,
+unconfirmed,Arenaria melanocephala,Black Turnstone,https://ebird.org/species/blktur,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S19631245
+unconfirmed,Calidris acuminata,Sharp-tailed Sandpiper,https://ebird.org/species/shtsan,no confiable sin documentación,https://ebird.org/checklist/S95354797
+unconfirmed,Stercorarius maccormicki,South Polar Skua,https://ebird.org/species/sopsku1,la única foto es demasiado pobre para confirmar; el registro de todos modos está en evaluación para el próximo reporte: https://ebird.org/checklist/S145221574,https://ebird.org/checklist/S8002979
+unconfirmed,Stercorarius chilensis,Chilean Skua,https://ebird.org/species/chisku1,este registro está publicado en el reporte 3. No cambia el estatus 'un' porque no tiene documentación,https://ebird.org/checklist/S19364840
+unconfirmed,Gygis candida,Blue-billed White Tern,https://ebird.org/species/whiter4,hay otros registros de las mismas fechas que tienen fotos; he contactado a los observadores para que envíen sus registros a CERO para incluir en el reporte 8,https://ebird.org/checklist/S19631528
+unconfirmed,Anous ceruleus,Blue Noddy,https://ebird.org/species/bugnod,,
+unconfirmed,Sterna dougallii,Roseate Tern,https://ebird.org/species/roster,Nuevo en 2026,https://ebird.org/checklist/S399612176
+unconfirmed,Phaethon rubricauda,Red-tailed Tropicbird,https://ebird.org/species/rettro,no confiable sin documentación,https://ebird.org/checklist/S19631456
+unconfirmed,Phaethon lepturus,White-tailed Tropicbird,https://ebird.org/species/whttro,Nuevo en 2026,https://ebird.org/checklist/S356874031
+unconfirmed,Phoebastria nigripes,Black-footed Albatross,https://ebird.org/species/bkfalb,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S18959529
+unconfirmed,Hydrobates homochroa,Ashy Storm Petrel,https://ebird.org/species/asspet,,
+unconfirmed,Fulmarus glacialoides,Southern Fulmar,https://ebird.org/species/souful1,,
+unconfirmed,Ardenna carneipes,Flesh-footed Shearwater,https://ebird.org/species/flfshe,registro no aceptado por CERO por falta de información para excluir otras posibles especies,https://ebird.org/checklist/S19356590
+unconfirmed,Pterodroma leucoptera,Gould's Petrel,https://ebird.org/species/goupet1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S27187381
+unconfirmed,Pterodroma inexpectata,Mottled Petrel,https://ebird.org/species/motpet,,
+unconfirmed,Pterodroma neglecta,Kermadec Petrel,https://ebird.org/species/kerpet,excelente registro. No tengo idea cómo contactar al observador para incluirlo en el reporte 8,https://ebird.org/checklist/S139904862
+unconfirmed,Morus capensis,Cape Gannet,https://ebird.org/species/capgan1,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S275902778
+unconfirmed,Botaurus involucris,Stripe-backed Bittern,https://ebird.org/species/stbbit1,,
+unconfirmed,Cypseloides niger,American Black Swift,https://ebird.org/species/blkswi,Nuevo en 2026,https://ebird.org/checklist/S168206161
+unconfirmed,Polytmus theresiae,Green-tailed Goldenthroat,https://ebird.org/species/grtgol1,,
+unconfirmed,Lophornis delattrei,Rufous-crested Coquette,https://ebird.org/species/ruccoq1,,
+unconfirmed,Heliomaster furcifer,Blue-tufted Starthroat,https://ebird.org/species/bltsta2,,
+unconfirmed,Chionomesa lactea,Sapphire-spangled Emerald,https://ebird.org/species/saseme1,,
+unconfirmed,Harpagus diodon,Rufous-thighed Kite,https://ebird.org/species/rutkit1,,
+unconfirmed,Ictinia mississippiensis,Mississippi Kite,https://ebird.org/species/miskit,Primer registro en 2026!,https://ebird.org/checklist/S404360907
+unconfirmed,Brotogeris sanctithomae,Tui Parakeet,https://ebird.org/species/tuipar1,,
+unconfirmed,Hapalopsittaca amazonina,Rusty-faced Parrot,https://ebird.org/species/rufpar2,,
+unconfirmed,Rhynchocyclus olivaceus,Eastern Olivaceous Flatbill,https://ebird.org/species/olifla3,Nuevo en 2026,https://ebird.org/checklist/S408284591
+unconfirmed,Elaenia pelzelni,Brownish Elaenia,https://ebird.org/species/broela1,este registro irá en el reporte 8,https://ebird.org/checklist/S259709129
+unconfirmed,Myiarchus tyrannulus,Brown-crested Flycatcher,https://ebird.org/species/bncfly,,
+unconfirmed,Ochthoeca piurae,Piura Chat-Tyrant,https://ebird.org/species/pictyr1,este registro irá en el reporte 8,https://ebird.org/checklist/S195148974
+unconfirmed,Arundinicola leucocephala,White-headed Marsh Tyrant,https://ebird.org/species/whmtyr1,ya le escribí al observador para que envíe su registro para el reporte 8,https://ebird.org/checklist/S262340675
+unconfirmed,Furnarius torridus,Bay Hornero,https://ebird.org/species/pabhor2,,
+unconfirmed,Vireo griseus,White-eyed Vireo,https://ebird.org/species/whevir,Nuevo en 2026,https://ebird.org/checklist/S290184693
+unconfirmed,Tachycineta bicolor,Tree Swallow,https://ebird.org/species/treswa,,
+unconfirmed,Pygochelidon melanoleuca,Black-collared Swallow,https://ebird.org/species/blcswa2,Nuevo en 2026,https://ebird.org/checklist/S283043655
+unconfirmed,Bombycilla cedrorum,Cedar Waxwing,https://ebird.org/species/cedwax,es el mismo único registro que justifica tener esta especie en la lista de Ecuador,https://ebird.org/checklist/S19631174
+unconfirmed,Sturnella magna,Eastern Meadowlark,https://ebird.org/species/easmea,ya le escribí al observador para que envíe su registro para el reporte 8,https://ebird.org/checklist/S210352462
+unconfirmed,Geothlypis velata,Southern Yellowthroat,https://ebird.org/species/masyel5,discutido como Geothlypis sp. en el reporte 7; en proceso de evaluación,
+unconfirmed,Setophaga coronata,Yellow-rumped Warbler,https://ebird.org/species/yerwar,Nuevo en 2026,https://ebird.org/checklist/S292380321
+unconfirmed,Setophaga dominica,Yellow-throated Warbler,https://ebird.org/species/yetwar,Nuevo en 2026,https://ebird.org/checklist/S407610748
+unconfirmed,Conirostrum margaritae,Pearly-breasted Conebill,https://ebird.org/species/pebcon1,Nuevo en 2026,https://ebird.org/checklist/S45366969
+unconfirmed,Sporophila intermedia,Grey Seedeater,https://ebird.org/species/grysee1,hay otro registro de Dusan que está en revisión para el reporte 8; contactaré al observador para que permita incluir también este,https://ebird.org/checklist/S196620008
+unconfirmed,Piezorina cinerea,Cinereous Finch,https://ebird.org/species/ciwfin1,,

@@ -19,11 +19,12 @@ sed -i 's/[api_key]//g' data/Bird_List_EC.html
 
 EBIRD VS CERO:
 ```
-1/ Get data
-make diff_cero_and_ebird
+1/ Get eBird list 
+https://ebird.org/region/EC/bird-list
+=> Save as data/Bird_List_EC.html
 
-2/ Change CSV
-gedit data/species_list.csv
+2/ Get data & change CSV
+make diff_cero_and_ebird
 
 3/ Run script
 npm run processSpecies
